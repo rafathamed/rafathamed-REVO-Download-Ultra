@@ -1,6 +1,6 @@
 ﻿{
     "version":  "1.0.18",
     "url":  "https://github.com/rafathamed/rafathamed-REVO-Download-Ultra/releases/download/v1.0.18/REVO-Download-Setup.exe",
-    "sha256":  "f4095d2769f0c2343d20da2463bf94b550d37f8efe4a71c39f1496bb86fc3f72",
-    "sig":  "fbd65d43f1c32b516c8dda3ccb7f44cfebc58c4490f58324dfd9fc6ea60bb99be246c215b582d40a47d6dff1f107712855e416c16f9cae751ac0631e2ee3fe0e"
+    "sha256":  "dd1fdb2b8dc29a5fec00d1e80c517f6a9e7e590a3c2e752043f818aa628f8e1f",
+    "sig":  "be8d6f7bde02b53e3cee5e420a55b13e04198afc4b21cd865af32b729d6fa68e0d3baf4f003519fe9b7741e63641a7ca6f915e22e93940f48b4dce38dbb48809"
 }
